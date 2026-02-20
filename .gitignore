@@ -1,0 +1,8 @@
+temp/
+test-profile/
+node_modules/
+test-results/
+playwright-report/
+playwright/.cache/
+.env
+package-lock.json

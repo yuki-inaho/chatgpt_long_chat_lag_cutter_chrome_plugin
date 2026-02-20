@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChatGPT Long Chat Lag Cutter Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>ChatGPT Long Chat Lag Cutter</h1>
+    <p class="subtitle">DOM virtualization for long chats</p>
+  </div>
+
+  <!-- Enable / Disable toggle -->
+  <div class="setting-row">
+    <label for="toggle-enabled">Enabled</label>
+    <label class="toggle">
+      <input type="checkbox" id="toggle-enabled" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Keep Last Turns -->
+  <div class="setting-row">
+    <label for="input-keep">Keep Last Turns</label>
+    <input type="number" id="input-keep" min="1" max="100" value="5">
+  </div>
+
+  <!-- Step Turns -->
+  <div class="setting-row">
+    <label for="input-step">Step Turns</label>
+    <input type="number" id="input-step" min="5" max="100" value="5">
+  </div>
+
+  <!-- Debug Mode toggle -->
+  <div class="setting-row">
+    <label for="toggle-debug">Debug Mode</label>
+    <label class="toggle">
+      <input type="checkbox" id="toggle-debug">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Status display -->
+  <div class="status" id="status-area">
+    <span id="status-text">Not connected</span>
+  </div>
+
+  <!-- Save button -->
+  <button class="btn-save" id="btn-save">Save &amp; Reload</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
